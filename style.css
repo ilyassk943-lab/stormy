@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #050816;
+  overflow-x: hidden;
+}
+
+/* 🌌 3D Background */
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 20% 20%, #4f46e5, transparent),
+              radial-gradient(circle at 80% 80%, #06b6d4, transparent),
+              radial-gradient(circle at 50% 50%, #9333ea, transparent);
+  filter: blur(50px);
+  animation: move 12s infinite alternate;
+  z-index: -1;
+}
+
+@keyframes move {
+  0% { transform: translate(0,0) scale(1); }
+  100% { transform: translate(-10%,-10%) scale(1.2); }
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+/* LINKS */
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-top: 120px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #06b6d4;
+  color: black;
+  border-radius: 10px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+/* GLASS CARD */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  padding: 20px;
+}
